@@ -1,0 +1,341 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* lo mire de chatgpt, es para darle sombra a la imagen de fondo*/
+    background-image: linear-gradient(rgba(100, 100, 100, 0.4), rgba(100, 100, 100, 0.4)), url("../img/BGmilitar.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1b3a1b;
+    color: #f5f5dc;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: #2e5d2e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    flex-wrap: wrap;
+    gap: 15px;
+    border: 1px solid yellow;
+    z-index: 10000000000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+#menu-toggle {
+    display: none;
+}
+
+.hamburguesa {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #f5f5dc;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+p {
+    line-height: 1.5;
+}
+
+.juego {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #f5f5dc;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: #ffd700;
+}
+
+.monedas {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #3d7a3d;
+    padding: 8px 18px;
+    border-radius: 20px;
+    flex-shrink: 0;
+
+}
+
+.monedas img {
+    width: 25px;
+}
+
+.monedas span {
+    color: yellow;
+    font-weight: bold;
+}
+
+.logo {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo img {
+    width: min(500px, 90%);
+}
+
+.soldados {
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.card {
+    display: flex;
+    flex: 1 1 250px;
+    max-width: 250px;
+    flex-direction: column;
+    align-items: center;
+    background-color: #2e5d2e;
+    border: 2px solid yellow;
+    border-radius: 10px;
+    width: 250px;
+    padding: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.historia {
+    padding: 20px 20px 60px 20px;
+    text-align: center;
+}
+.historia h2 {
+    margin-bottom: 20px;
+}
+
+.lore {
+    margin-top: 30px;
+    background-color: #2e5d2e;
+    border: 2px solid yellow;
+    padding: 30px;
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: 10px;
+    text-align: justify;
+    line-height: 1.7;
+}
+.contacto {
+    padding: 20px 20px 60px 20px;
+    text-align: center;
+}
+
+.contacto h2 {
+    margin-bottom: 20px;
+}
+
+.soporte {
+    margin-top: 30px;
+    background-color: #2e5d2e;
+    border: 2px solid yellow;
+    padding: 30px;
+    max-width: 600px;
+    margin: 0 auto;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.correo {
+    background-color: #1b3a1b;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: yellow;
+    font-weight: bold;
+}
+
+.boton {
+    text-decoration: none;
+    background-color: #ffd700;
+    color: #1b3a1b;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #ffea55;
+    transform: scale(1.05);
+}
+
+footer {
+background-color: #244d24;
+    padding: 20px 15px;
+    border: 1px solid yellow;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    height: auto;
+    min-height: 100px;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-wrap: wrap;
+    }
+
+    .hamburguesa {
+        display: block;
+    }
+
+    .links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    background-color: #2e5d2e;
+    padding: 20px 0;
+
+    border-top: 1px solid yellow;
+    border-bottom: 1px solid yellow;
+    }
+
+    #menu-toggle:checked ~ .links {
+        display: flex;
+    }
+}
+
+#inicio,
+#soldados,
+#historia,
+#contacto {
+    scroll-margin-top: 90px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.monedas-footer-container {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#btn-ganar-monedas {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%; 
+  max-width: 280px; 
+}
+
+
+@media (min-width: 600px) {
+  .monedas-footer-container {
+    flex-direction: row; 
+    justify-content: space-around;
+  }
+
+  #btn-ganar-monedas, .carrito {
+    width: auto; 
+  }
+  footer {
+    flex-direction: column;
+    gap: 15px; 
+  }
+  footer p, .monedas {
+    text-align: center;
+    width: auto;
+  }
+}
+
+#btn-ganar-monedas {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%; 
+    max-width: 280px;        
+    background-color: #ffd700;
+    color: #1b3a1b;
+    border: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#btn-ganar-monedas:hover {
+    background-color: #ffea55;
+    transform: scale(1.05);
+}
+
+@media (min-width: 650px) {
+    footer {
+        flex-direction: row;
+        justify-content: space-around;
+        gap: 30px;
+    }
+
+    #btn-ganar-monedas {
+        width: auto; 
+    }
+}
+
+/* Lo del @media es de chatgpt que no se si lo habéis visto en clase

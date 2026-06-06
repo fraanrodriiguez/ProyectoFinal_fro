@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pagina web libre sobre mi videojuego">
+    <meta name="keywords" content="tarea, miniarmy, MiniArmy, mini, army, dam">
+    <meta name="author" content="Francisco Rodríguez Olías">
+    <title>MiniArmy</title>
+    <link rel="stylesheet" href="css/estilo1.css">
+</head>
+<body id="inicio">
+    <header>
+        <div class="juego">MiniArmy</div>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburguesa">
+        ☰
+        </label>
+        <nav class="links">
+            <a href="#inicio">Inicio</a>
+            <a href="#soldados">Soldados</a>
+            <a href="#historia">Historia</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="logo">
+        <img src="img/logo1.png" alt="Logo">
+    </section>
+
+    <section class="soldados">
+        <section id="soldados" class="soldados"></section>
+        <h2>Elige tu Soldado</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="img/asalto.png" alt="Asalto">
+                <h3>Asalto</h3>
+                <p>Especialista en combate cercano y gran velocidad.</p>
+            </div>
+            <div class="card">
+                <img src="img/sniper1.png" alt="Francotirador">
+                <h3>Francotirador</h3>
+                <p>Ataque preciso a larga distancia y daño crítico.</p>
+            </div>
+            <div class="card">
+                <img src="img/pesado.png" alt="Pesado">
+                <h3>Pesado</h3>
+                <p>Alta resistencia y potencia destructiva.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="historia">
+        <section id="historia" class="historia"></section>
+        <h2>Historia de MiniArmy</h2>
+        <div class="lore">
+            <p>
+                En el año 2098, el mundo quedó dividido en pequeñas naciones militares
+                tras la Gran Guerra Digital. Las antiguas potencias desaparecieron
+                y surgieron ejércitos independientes formados por soldados de élite
+                modificados con tecnología avanzada.
+            </p>
+            <br>
+            <p>
+                En MiniArmy, tú lideras una unidad especial creada para restaurar
+                el equilibrio mundial. Recluta guerreros, mejora tu ejército y domina
+                el campo de batalla en enfrentamientos infinitos.
+            </p>
+        </div>
+    </section>
+
+    <section class="contacto">
+    <section id="contacto" class="contacto"></section>
+    <h2>Contacto</h2>
+
+        <div class="soporte">
+            <p>¿Tienes un problema o sugerencia?</p>
+            <p>Envíanos un ticket a nuestro correo oficial:</p>
+
+            <div class="correo">
+                <span>miniarmysoporte@gmail.com</span>
+            </div>
+
+            <a href="#" class="boton">
+                Enviar Ticket
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 MiniArmy - Francisco Rodríguez Olías</p>
+        <div class="monedas">
+            <img src="img/coin_01.png" alt="Moneda">
+            <span id="total-monedas-txt">0</span>
+        </div>
+        <button id="btn-ganar-monedas">Ganar Monedas (<span id="intentos-txt">100</span>)</button>
+    </footer>
+    <script src="js/script1.js"></script>
+</body>
+</html>
